@@ -1,0 +1,1 @@
+(c) 2026 Wagnersoft IT Solutions.
